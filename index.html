@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#f7f3ed" />
     <meta
       name="description"
-      content="将多行文本自动拆分成表格，点击任意一项即可复制并标记复制状态。"
+      content="将多行文本自动去重并拆分成表格，点击任意一项即可复制并标记复制状态。"
     />
     <title>逐行复制 · 点一下，就复制</title>
     <link
@@ -48,7 +48,7 @@
           <p class="eyebrow"><span></span>多行文本整理工具</p>
           <h1 id="pageTitle">粘贴多行内容，<br /><em>点一下，就复制。</em></h1>
           <p class="hero-copy">
-            每一行自动拆成一项。点击表格里的任意内容即可复制，刚复制的那一项会被清晰标记。
+            每一行自动拆成一项并去除重复内容。点击表格里的任意内容即可复制，刚复制的那一项会被清晰标记。
           </p>
         </section>
 
@@ -59,10 +59,10 @@
                 <span class="step-number">01</span>
                 <div>
                   <h2 id="inputTitle">粘贴文本</h2>
-                  <p>每行一项，空行会自动忽略</p>
+                  <p>每行一项，空行与重复内容会自动忽略</p>
                 </div>
               </div>
-              <span class="line-count" id="lineCount">0 行</span>
+              <span class="line-count" id="lineCount">0 项</span>
             </div>
 
             <div class="textarea-wrap">

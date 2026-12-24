@@ -56,10 +56,17 @@
   let copyAnimationTimer = null;
 
   function parseItems(text) {
-    return text
-      .split(/\r?\n/)
-      .map((line) => line.trim())
-      .filter(Boolean);
+    const seen = new Set();
+    const items = [];
+
+    text.split(/\r?\n/).forEach((line) => {
+      const value = line.trim();
+      if (!value || seen.has(value)) return;
+      seen.add(value);
+      items.push(value);
+    });
+
+    return items;
   }
 
   function arraysEqual(first, second) {
@@ -180,7 +187,7 @@
     const copiedCount = state.copiedIndexes.size;
     const progress = total === 0 ? 0 : (copiedCount / total) * 100;
 
-    elements.lineCount.textContent = `${total} 行`;
+    elements.lineCount.textContent = `${total} 项`;
     elements.progressText.textContent = `已复制 ${copiedCount} / ${total}`;
     elements.progressBar.style.width = `${progress}%`;
     elements.clearBtn.hidden = elements.sourceText.value.length === 0;
@@ -336,7 +343,7 @@
   }
 
   function fillSample() {
-    setSourceText(SAMPLE_TEXT, { toastMessage: `已填入 ${parseItems(SAMPLE_TEXT).length} 行示例` });
+    setSourceText(SAMPLE_TEXT, { toastMessage: `已填入 ${parseItems(SAMPLE_TEXT).length} 项示例` });
     elements.sourceText.blur();
   }
 
