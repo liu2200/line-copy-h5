@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#f7f3ed" />
     <meta
       name="description"
-      content="将多行文本自动去重并拆分成表格，点击任意一项即可复制并标记复制状态。"
+      content="多行文本去重复制工具与中英双语话术库，按分类查找并一键复制。"
     />
-    <title>逐行复制 · 点一下，就复制</title>
+    <title>逐行工作台 · 复制工具与双语话术库</title>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='15' fill='%23ff6247'/%3E%3Cg fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='14' y='10' width='21' height='27' rx='6'/%3E%3Cpath d='M20 19h9M20 26h9'/%3E%3C/g%3E%3C/svg%3E"
@@ -21,7 +21,7 @@
 
     <div class="app">
       <header class="topbar">
-        <a class="brand" href="#" aria-label="逐行复制首页">
+        <a class="brand" id="brandHome" href="#" aria-label="回到逐行复制">
           <span class="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none">
               <rect x="5" y="5" width="12" height="14" rx="3"></rect>
@@ -30,10 +30,34 @@
             </svg>
           </span>
           <span class="brand-copy">
-            <strong>逐行复制</strong>
-            <small>LINE COPY</small>
+            <strong>逐行工作台</strong>
+            <small>LINE COPY &amp; SCRIPTS</small>
           </span>
         </a>
+        <nav class="mode-switch" aria-label="切换工具">
+          <button
+            class="mode-tab is-active"
+            id="copyModeBtn"
+            type="button"
+            data-view="copy"
+            aria-current="page"
+          >
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <rect x="4" y="4" width="12" height="12" rx="3"></rect>
+              <path d="M7 8h6M7 12h4"></path>
+            </svg>
+            逐行复制
+          </button>
+          <button class="mode-tab" id="scriptsModeBtn" type="button" data-view="scripts">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4.5 4.5h7.7a2 2 0 0 1 2 2v3.2a2 2 0 0 1-2 2H9l-3.4 2.6v-2.6H4.5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2Z"></path>
+              <path d="M7 7.7h4.7M7 10.2h3"></path>
+              <path d="M15.6 8.2h.4a2 2 0 0 1 2 2v2.6a2 2 0 0 1-2 2h-.8v2l-2.6-2h-2"></path>
+            </svg>
+            话术库
+            <span class="mode-count" id="navScriptCount">0</span>
+          </button>
+        </nav>
         <span class="privacy-pill">
           <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M10 2.5 4 5v4.7c0 3.6 2.4 6.1 6 7.8 3.6-1.7 6-4.2 6-7.8V5l-6-2.5Z"></path>
@@ -44,16 +68,17 @@
       </header>
 
       <main>
-        <section class="hero" aria-labelledby="pageTitle">
-          <p class="eyebrow"><span></span>多行文本整理工具</p>
-          <h1 id="pageTitle">粘贴多行内容，<br /><em>点一下，就复制。</em></h1>
-          <p class="hero-copy">
-            每一行自动拆成一项并去除重复内容。点击表格里的任意内容即可复制，刚复制的那一项会被清晰标记。
-          </p>
-        </section>
+        <div class="view-panel" id="copyView" data-view-panel="copy">
+          <section class="hero" aria-labelledby="pageTitle">
+            <p class="eyebrow"><span></span>多行文本整理工具</p>
+            <h1 id="pageTitle">粘贴多行内容，<br /><em>点一下，就复制。</em></h1>
+            <p class="hero-copy">
+              每一行自动拆成一项并去除重复内容。点击表格里的任意内容即可复制，刚复制的那一项会被清晰标记。
+            </p>
+          </section>
 
-        <div class="workspace">
-          <section class="card composer" aria-labelledby="inputTitle">
+          <div class="workspace">
+            <section class="card composer" aria-labelledby="inputTitle">
             <div class="section-heading">
               <div class="heading-group">
                 <span class="step-number">01</span>
@@ -105,9 +130,9 @@
                 清空重来
               </button>
             </div>
-          </section>
+            </section>
 
-          <section class="card result" aria-labelledby="resultTitle">
+            <section class="card result" aria-labelledby="resultTitle">
             <div class="section-heading">
               <div class="heading-group">
                 <span class="step-number step-number--green">02</span>
@@ -163,15 +188,333 @@
               <p>在上方输入或粘贴内容，这里会立即生成可点击复制的列表。</p>
               <button class="empty-action" id="emptySampleBtn" type="button">先试试示例内容</button>
             </div>
+            </section>
+          </div>
+        </div>
+
+        <div class="view-panel" id="scriptsView" data-view-panel="scripts" hidden>
+          <section class="hero hero--scripts" aria-labelledby="scriptsPageTitle">
+            <p class="eyebrow"><span></span>中英双语话术工作台</p>
+            <h1 id="scriptsPageTitle">一套好话术，<br /><em>中英随时用。</em></h1>
+            <p class="hero-copy">
+              按合作阶段整理常用沟通内容。每条话术都对应中英文版本，可以分别复制，也可以一键复制双语全文。
+            </p>
           </section>
+
+          <div class="library-layout">
+            <section class="card library-controls" aria-labelledby="categoryTitle">
+              <div class="section-heading library-heading">
+                <div class="heading-group">
+                  <span class="step-number">01</span>
+                  <div>
+                    <h2 id="categoryTitle">选择话术分类</h2>
+                    <p>按沟通阶段快速找到合适内容</p>
+                  </div>
+                </div>
+                <button class="button button--primary button--add" id="addScriptBtn" type="button">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 4v12M4 10h12"></path>
+                  </svg>
+                  新增话术
+                </button>
+              </div>
+
+              <div class="category-tabs" role="tablist" aria-label="话术分类">
+                <button
+                  class="category-tab is-active"
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  data-category="all"
+                >
+                  <span>全部话术</span>
+                  <span class="category-count" id="count-all">0</span>
+                </button>
+                <button
+                  class="category-tab"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  data-category="opening"
+                >
+                  <span>开场话术</span>
+                  <span class="category-count" id="count-opening">0</span>
+                </button>
+                <button
+                  class="category-tab"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  data-category="interest"
+                >
+                  <span>回复感兴趣：进一步推进合作</span>
+                  <span class="category-count" id="count-interest">0</span>
+                </button>
+                <button
+                  class="category-tab"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  data-category="longterm"
+                >
+                  <span>长期合作</span>
+                  <span class="category-count" id="count-longterm">0</span>
+                </button>
+              </div>
+
+              <div class="library-tools">
+                <label class="search-box" for="scriptSearch">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <circle cx="8.7" cy="8.7" r="5"></circle>
+                    <path d="m12.5 12.5 3.3 3.3"></path>
+                  </svg>
+                  <input
+                    id="scriptSearch"
+                    type="search"
+                    placeholder="搜索标题或中英文内容"
+                    autocomplete="off"
+                  />
+                  <button
+                    class="search-clear"
+                    id="clearSearchBtn"
+                    type="button"
+                    aria-label="清除搜索"
+                    hidden
+                  >
+                    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <path d="m6 6 8 8M14 6l-8 8"></path>
+                    </svg>
+                  </button>
+                </label>
+                <span class="library-result-count" id="libraryResultCount">共 0 条话术</span>
+              </div>
+            </section>
+
+            <section class="library-results" aria-labelledby="libraryListTitle">
+              <div class="results-heading">
+                <div>
+                  <p class="results-kicker">SCRIPT COLLECTION</p>
+                  <h2 id="libraryListTitle">话术列表</h2>
+                </div>
+                <span class="active-filter-label" id="activeCategoryLabel">全部话术</span>
+              </div>
+              <div class="script-grid" id="scriptGrid"></div>
+              <div class="library-empty card" id="libraryEmpty" hidden>
+                <div class="library-empty-icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" fill="none">
+                    <path d="M11 11h18a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5h-7l-8 6v-6h-3a5 5 0 0 1-5-5v-8a5 5 0 0 1 5-5Z"></path>
+                    <path d="M16 17h11M16 23h7"></path>
+                    <circle cx="36" cy="36" r="7"></circle>
+                    <path d="M36 32.5v7M32.5 36h7"></path>
+                  </svg>
+                </div>
+                <h3 id="libraryEmptyTitle">还没有话术</h3>
+                <p id="libraryEmptyText">新增第一条中英双语话术，建立你的沟通素材库。</p>
+                <button class="empty-action" id="libraryEmptyAction" type="button">新增话术</button>
+              </div>
+            </section>
+          </div>
         </div>
       </main>
 
       <footer class="footer">
-        <span>点击任意一行即可复制</span>
+        <span id="footerHint">点击任意一行即可复制</span>
         <span aria-hidden="true">·</span>
         <span>数据只保存在当前浏览器</span>
       </footer>
+    </div>
+
+    <div class="modal-layer" id="scriptDetailModal" hidden>
+      <button
+        class="modal-backdrop"
+        type="button"
+        data-close-modal="detail"
+        aria-label="关闭话术详情"
+      ></button>
+      <section
+        class="modal-panel modal-panel--detail"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="detailTitle"
+      >
+        <div class="modal-sheet-handle" aria-hidden="true"></div>
+        <header class="modal-head">
+          <div class="modal-title-group">
+            <div class="modal-kicker">
+              <span class="category-pill" id="detailCategory"></span>
+              <span class="origin-badge" id="detailOrigin"></span>
+            </div>
+            <h2 id="detailTitle"></h2>
+          </div>
+          <button class="modal-close" id="detailCloseBtn" type="button" aria-label="关闭">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="m5.5 5.5 9 9M14.5 5.5l-9 9"></path>
+            </svg>
+          </button>
+        </header>
+
+        <div class="modal-body detail-body">
+          <div class="detail-meta-row">
+            <span>双语全文</span>
+            <div class="detail-meta-actions">
+              <button class="text-action" id="editScriptBtn" type="button">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="m13.8 4.2 2 2M5 15l2.8-.6 7.7-7.7a1.4 1.4 0 0 0 0-2l-.2-.2a1.4 1.4 0 0 0-2 0l-7.7 7.7L5 15Z"></path>
+                </svg>
+                <span>编辑</span>
+              </button>
+              <button class="text-action text-action--danger" id="deleteScriptBtn" type="button">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M4.8 6.4h10.4M8 6.4V4.8h4v1.6M6.3 6.4l.6 8.7h6.2l.6-8.7M8.6 9v3.6M11.4 9v3.6"></path>
+                </svg>
+                <span>删除</span>
+              </button>
+            </div>
+          </div>
+
+          <article class="language-block language-block--zh">
+            <div class="language-heading">
+              <div>
+                <span class="language-code">ZH</span>
+                <strong>中文</strong>
+              </div>
+              <button class="inline-copy" type="button" data-copy-detail="zh">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <rect x="7" y="6.5" width="8.5" height="9.5" rx="2"></rect>
+                  <path d="M12.5 6.5V5.8A1.8 1.8 0 0 0 10.7 4H6.3A1.8 1.8 0 0 0 4.5 5.8v6.4A1.8 1.8 0 0 0 6.3 14h.7"></path>
+                </svg>
+                <span>复制中文</span>
+              </button>
+            </div>
+            <p class="script-message" id="detailZh"></p>
+          </article>
+
+          <article class="language-block language-block--en">
+            <div class="language-heading">
+              <div>
+                <span class="language-code">EN</span>
+                <strong>English</strong>
+              </div>
+              <button class="inline-copy" type="button" data-copy-detail="en">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <rect x="7" y="6.5" width="8.5" height="9.5" rx="2"></rect>
+                  <path d="M12.5 6.5V5.8A1.8 1.8 0 0 0 10.7 4H6.3A1.8 1.8 0 0 0 4.5 5.8v6.4A1.8 1.8 0 0 0 6.3 14h.7"></path>
+                </svg>
+                <span>复制英文</span>
+              </button>
+            </div>
+            <p class="script-message" id="detailEn"></p>
+          </article>
+        </div>
+
+        <footer class="modal-footer detail-copy-footer">
+          <button class="button button--primary" type="button" data-copy-detail="both">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <rect x="7" y="6.5" width="8.5" height="9.5" rx="2"></rect>
+              <path d="M12.5 6.5V5.8A1.8 1.8 0 0 0 10.7 4H6.3A1.8 1.8 0 0 0 4.5 5.8v6.4A1.8 1.8 0 0 0 6.3 14h.7"></path>
+            </svg>
+            复制双语
+          </button>
+          <button class="button button--soft" type="button" data-copy-detail="zh">复制中文</button>
+          <button class="button button--soft" type="button" data-copy-detail="en">复制英文</button>
+        </footer>
+      </section>
+    </div>
+
+    <div class="modal-layer" id="scriptEditorModal" hidden>
+      <button
+        class="modal-backdrop"
+        type="button"
+        data-close-modal="editor"
+        aria-label="关闭话术编辑"
+      ></button>
+      <section
+        class="modal-panel modal-panel--editor"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="editorTitle"
+      >
+        <div class="modal-sheet-handle" aria-hidden="true"></div>
+        <header class="modal-head">
+          <div class="modal-title-group">
+            <p class="editor-kicker" id="editorKicker">NEW SCRIPT</p>
+            <h2 id="editorTitle">新增话术</h2>
+          </div>
+          <button class="modal-close" id="editorCloseBtn" type="button" aria-label="关闭">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="m5.5 5.5 9 9M14.5 5.5l-9 9"></path>
+            </svg>
+          </button>
+        </header>
+
+        <form id="scriptForm" novalidate>
+          <div class="modal-body editor-body">
+            <div class="form-row">
+              <label class="field" for="scriptTitle">
+                <span class="field-label">话术标题</span>
+                <input
+                  id="scriptTitle"
+                  name="title"
+                  type="text"
+                  maxlength="60"
+                  placeholder="例如：首次联系品牌邀约"
+                  autocomplete="off"
+                  required
+                />
+              </label>
+              <label class="field" for="scriptCategory">
+                <span class="field-label">话术分类</span>
+                <select id="scriptCategory" name="category" required>
+                  <option value="opening">开场话术</option>
+                  <option value="interest">回复感兴趣：进一步推进合作</option>
+                  <option value="longterm">长期合作</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field" for="scriptZh">
+              <span class="field-head">
+                <span class="field-label">中文内容</span>
+                <small id="zhCharCount">0 字</small>
+              </span>
+              <textarea
+                id="scriptZh"
+                name="zh"
+                rows="9"
+                placeholder="输入中文话术，空行和表情符号都会原样保留…"
+                required
+              ></textarea>
+            </label>
+
+            <label class="field" for="scriptEn">
+              <span class="field-head">
+                <span class="field-label">英文内容</span>
+                <small id="enCharCount">0 chars</small>
+              </span>
+              <textarea
+                id="scriptEn"
+                name="en"
+                rows="9"
+                lang="en"
+                placeholder="Enter the English version here…"
+                required
+              ></textarea>
+            </label>
+
+            <p class="form-error" id="scriptFormError" role="alert" hidden></p>
+          </div>
+
+          <footer class="modal-footer editor-footer">
+            <button class="button button--soft" id="cancelEditorBtn" type="button">取消</button>
+            <button class="button button--primary" id="saveScriptBtn" type="submit">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="m4.8 10.2 3.2 3.2 7.2-7"></path>
+              </svg>
+              <span>保存话术</span>
+            </button>
+          </footer>
+        </form>
+      </section>
     </div>
 
     <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
