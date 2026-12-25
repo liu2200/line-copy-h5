@@ -193,13 +193,13 @@
         </div>
 
         <div class="view-panel" id="scriptsView" data-view-panel="scripts" hidden>
-          <section class="hero hero--scripts" aria-labelledby="scriptsPageTitle">
+          <!-- <section class="hero hero--scripts" aria-labelledby="scriptsPageTitle">
             <p class="eyebrow"><span></span>中英双语话术工作台</p>
             <h1 id="scriptsPageTitle">一套好话术，<br /><em>中英随时用。</em></h1>
             <p class="hero-copy">
               按合作阶段整理常用沟通内容。每条话术都对应中英文版本，可以分别复制，也可以一键复制双语全文。
             </p>
-          </section>
+          </section> -->
 
           <div class="library-layout">
             <section class="card library-controls" aria-labelledby="categoryTitle">
@@ -237,7 +237,7 @@
                   aria-selected="false"
                   data-category="opening"
                 >
-                  <span>开场话术</span>
+                  <span>开场话术(带联系方式)</span>
                   <span class="category-count" id="count-opening">0</span>
                 </button>
                 <button
@@ -526,7 +526,9 @@
       <span id="toastText"></span>
     </div>
 
-    <script src="./script-library-data.js"></script>
+    <script src="./script-library/opening.js"></script>
+    <script src="./script-library/interest.js"></script>
+    <script src="./script-library/longterm.js"></script>
     <script src="./app.js"></script>
   </body>
 </html>
