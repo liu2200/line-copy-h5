@@ -46,9 +46,6 @@ window.SCRIPT_LIBRARY_DATA.opening = [
 ✨ 妆前妆后对比
 💕 真实的产品测评与美妆生活方式分享
 
-💌 **有兴趣合作吗？欢迎联系我！**
-你可以直接回复此消息，或通过 WhatsApp 与我联系。我很乐意为你详细介绍目前的推广活动、合作要求、产品详情以及报酬相关信息。
-
 我们一直在寻找优秀的创作者建立长期合作关系，非常期待你能加入 Ailaishi 创作者大家庭！ 💗
 期待与您建立联系！
 
@@ -79,10 +76,6 @@ We're especially excited to work with creators who enjoy:
 👀 Lash glue application & styling videos  
 ✨ Before-and-after makeup looks  
 💕 Honest product reviews & beauty lifestyle content
-
-💌 **Interested in collaborating? Let's connect!**
-Feel free to reply to this message or contact me directly on WhatsApp. I'd be happy to share our available campaigns, collaboration requirements, product details, and payment information.
-
 
 We're always looking for talented beauty creators to build long-term partnerships with, and we'd absolutely love to welcome you to the Ailaishi Creator Family! 💗
 Looking forward to connecting with you!
@@ -183,7 +176,7 @@ Ailaishi Team`,
 
 💌 感兴趣加入我们吗？
 
-期待你的回复！你也可以直接通过 WhatsApp 联系我，了解更多合作详情。
+期待你的回复！
 
 Best wishes,
 Huahua
@@ -210,10 +203,6 @@ We'll provide video scripts, creative ideas, and successful content examples to 
 ✨ Long-Term Opportunities
 Outstanding creators may enjoy ongoing collaborations, early access to new products, and exclusive rewards.
 
-💌 Interested in Collaborating?
-
-We'd love to hear from you! Simply reply to this message or contact me directly via WhatsApp.
-
 Best wishes,
 Huahua
 Ailaishi Beauty Team
@@ -239,10 +228,6 @@ Premium Lash Glue 💕`,
 
 我们希望这不仅仅是一次简单的产品推广，而是一次能够让双方共同成长的合作！
 
-💌 你愿意了解更多合作细节吗？
-
-期待你的回复，也欢迎通过 WhatsApp 直接联系我！
-
 Huahua
 Ailaishi Beauty Team 💕`,
     en: `Hi beautiful! 😍
@@ -260,10 +245,6 @@ We'd love to invite you to become an Ailaishi creator!
 ✨ Access new products and long-term collaboration opportunities
 
 We hope this can be more than just a one-time promotion. We'd love to grow together and build a successful partnership!
-
-💌 Would you be interested in learning more?
-
-We can't wait to hear from you! Feel free to contact me directly via WhatsApp.
 
 Huahua
 Ailaishi Beauty Team 💕`,
@@ -288,8 +269,6 @@ Ailaishi Beauty Team 💕`,
 
 我们希望帮助你轻松创作优质内容，同时获得更多收益！
 
-💌 感兴趣吗？欢迎联系我了解合作详情！
-
 Best wishes,
 Huahua
 Ailaishi Beauty Team 💕`,
@@ -308,8 +287,6 @@ Here's what we offer:
 ✨ Long-Term Opportunities: Top-performing creators may receive more campaigns and ongoing collaboration opportunities.
 
 Our goal is to help you create amazing content while giving you opportunities to earn more!
-
-💌 Interested? Contact me to learn more!
 
 Best wishes,
 Huahua
@@ -386,8 +363,6 @@ Ailaishi Beauty Team 💕`,
 
 我们尊重每位创作者的个人风格，希望通过灵活的合作方式实现品牌与创作者的共同成长。
 
-💌 如果您对此合作感兴趣，欢迎回复或通过 WhatsApp 联系我！
-
 期待与您合作！
 
 Huahua
@@ -409,8 +384,6 @@ Here's what we offer:
 ✨ Ongoing campaigns and long-term partnership opportunities for outstanding creators.
 
 We value every creator's individual style and hope to build a flexible partnership where both our brand and creators can grow together.
-
-💌 Interested? Simply reply or contact me directly via WhatsApp!
 
 Looking forward to working with you!
 
@@ -482,8 +455,6 @@ Ailaishi Beauty Team 💕`,
 
 我们不会要求你完全照搬我们的脚本，你可以保留自己的创作风格。我们希望你的内容自然、有趣，也能真实地展示产品。
 
-💌 如果你有兴趣，很期待和你聊聊合作细节！
-
 Huahua
 Ailaishi Beauty Team 💕`,
     en: `Hi beautiful! 💗 We have a special collaboration invitation just for you!
@@ -501,8 +472,6 @@ As part of our creator family, you'll receive:
 ✨ Early access to new products and long-term partnership opportunities.
 
 We won't ask you to copy our scripts word for word. You're welcome to keep your own creative style. We want your videos to feel natural, engaging, and authentic!
-
-💌 Interested? We'd love to discuss the details with you!
 
 Huahua
 Ailaishi Beauty Team 💕`,
@@ -525,11 +494,6 @@ Ailaishi Beauty Team 💕`,
 
 我们希望与你一起测试不同的创意，让更多人认识我们的产品！
 
-💌 有兴趣一起合作吗？欢迎联系我！
-
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team 💕`,
     en: `Hey lovely! 😍 We'd love to create our next successful beauty video with you!
@@ -545,8 +509,6 @@ We'd love to invite you to join our creator collaboration program!
 ✨ Outstanding creators may also receive long-term partnership and new product promotion opportunities.
 
 We'd love to test different creative ideas together and introduce our products to more people!
-
-💌 Would you be interested in collaborating? Feel free to contact me!
 
 Huahua
 Ailaishi Beauty Team 💕`,
@@ -571,8 +533,6 @@ Ailaishi Beauty Team 💕`,
 
 我们希望找到真正喜欢美妆、愿意分享好产品的创作者，并一起实现长期成长。
 
-💌 如果你愿意了解这个机会，欢迎回复或 WhatsApp 联系我！
-
 期待与你合作！
 
 Huahua
@@ -592,8 +552,6 @@ We want to offer you more than just a one-time promotion:
 ✨ Long-Term Partnership: Top creators may receive priority access to new products and ongoing collaboration opportunities.
 
 We're looking for creators who genuinely love beauty and enjoy sharing great products with their audiences. We'd love to grow together!
-
-💌 Interested? Reply to this message or contact me directly via WhatsApp!
 
 Looking forward to working with you!
 
@@ -631,11 +589,6 @@ Ailaishi Beauty Team 💕`,
 
 我们非常期待与你合作，也希望能帮助你创造更多精彩内容和收入机会！
 
-💌 如果你感兴趣，只需要回复我，或者通过 WhatsApp 联系我，我们就可以进一步沟通合作细节！
-
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Best wishes,
 Huahua
 Ailaishi Beauty Team
@@ -666,8 +619,6 @@ We'll provide video scripts, trending creative ideas, filming suggestions, and s
 Outstanding creators may receive early access to new products, more promotional opportunities, and long-term partnership rewards.
 
 We're genuinely excited about the possibility of working together and helping you create amazing content while unlocking more earning opportunities!
-
-💌 If you're interested, simply reply to this message or contact me directly via WhatsApp to discuss the collaboration details!
 
 Best wishes,
 Huahua
