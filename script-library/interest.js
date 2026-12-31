@@ -55,9 +55,6 @@ If you're happy to follow our video script, we can confirm your shipping details
 
 Looking forward to working with you! 💗
 
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team`,
   },

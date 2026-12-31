@@ -333,14 +333,11 @@ Ailaishi Beauty Team 💕`,
 🎥 你体验产品后，拍摄 TikTok 视频分享给粉丝。
 💰 通过视频产生的有效订单，你可以获得销售佣金。
 🚀 如果视频表现很好，还可以获得额外奖励。
-🎬 我们会提供脚本和创作灵感，让拍摄更加轻松。
+🎬 我们会提供脚本和创作灵感，让拍摄更加轻松。 
 
 如果你喜欢我们的产品，我们也非常希望与你建立长期合作！
 
 💌 你觉得怎么样？期待你的回复！
-
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team 💕`,
@@ -363,9 +360,6 @@ Here's how it works:
 If you enjoy our products, we'd love to build a long-term partnership with you!
 
 💌 What do you think? Looking forward to hearing from you!
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team 💕`,
@@ -394,9 +388,6 @@ Ailaishi Beauty Team 💕`,
 
 💌 如果您对此合作感兴趣，欢迎回复或通过 WhatsApp 联系我！
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 期待与您合作！
 
 Huahua
@@ -420,9 +411,6 @@ Here's what we offer:
 We value every creator's individual style and hope to build a flexible partnership where both our brand and creators can grow together.
 
 💌 Interested? Simply reply or contact me directly via WhatsApp!
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Looking forward to working with you!
 
@@ -449,9 +437,6 @@ Ailaishi Beauty Team`,
 
 💌 你愿意免费体验我们的产品吗？
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 期待你的消息！
 
 Huahua
@@ -471,9 +456,6 @@ We'd love to send you a complimentary Ailaishi product to try, with an opportuni
 We believe that a great product combined with creative content can lead to an amazing partnership!
 
 💌 Would you be interested in trying our product for free?
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Looking forward to hearing from you!
 
@@ -502,9 +484,6 @@ Ailaishi Beauty Team 💕`,
 
 💌 如果你有兴趣，很期待和你聊聊合作细节！
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team 💕`,
     en: `Hi beautiful! 💗 We have a special collaboration invitation just for you!
@@ -524,9 +503,6 @@ As part of our creator family, you'll receive:
 We won't ask you to copy our scripts word for word. You're welcome to keep your own creative style. We want your videos to feel natural, engaging, and authentic!
 
 💌 Interested? We'd love to discuss the details with you!
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team 💕`,
@@ -572,9 +548,6 @@ We'd love to test different creative ideas together and introduce our products t
 
 💌 Would you be interested in collaborating? Feel free to contact me!
 
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team 💕`,
   },
@@ -600,9 +573,6 @@ Ailaishi Beauty Team 💕`,
 
 💌 如果你愿意了解这个机会，欢迎回复或 WhatsApp 联系我！
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 期待与你合作！
 
 Huahua
@@ -624,9 +594,6 @@ We want to offer you more than just a one-time promotion:
 We're looking for creators who genuinely love beauty and enjoy sharing great products with their audiences. We'd love to grow together!
 
 💌 Interested? Reply to this message or contact me directly via WhatsApp!
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Looking forward to working with you!
 
