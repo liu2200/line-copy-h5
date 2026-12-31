@@ -49,9 +49,6 @@ window.SCRIPT_LIBRARY_DATA.opening = [
 💌 **有兴趣合作吗？欢迎联系我！**
 你可以直接回复此消息，或通过 WhatsApp 与我联系。我很乐意为你详细介绍目前的推广活动、合作要求、产品详情以及报酬相关信息。
 
-📲 **WhatsApp:** +91 2248 0044
-👉 **直接与 Huahua 沟通：** [https://wa.me/9122480044](https://wa.me/9122480044)
-
 我们一直在寻找优秀的创作者建立长期合作关系，非常期待你能加入 Ailaishi 创作者大家庭！ 💗
 期待与您建立联系！
 
@@ -86,8 +83,6 @@ We're especially excited to work with creators who enjoy:
 💌 **Interested in collaborating? Let's connect!**
 Feel free to reply to this message or contact me directly on WhatsApp. I'd be happy to share our available campaigns, collaboration requirements, product details, and payment information.
 
-📲 **WhatsApp:** +91 2248 0044  
-👉 **Chat with Huahua directly:** [https://wa.me/9122480044](https://wa.me/9122480044)
 
 We're always looking for talented beauty creators to build long-term partnerships with, and we'd absolutely love to welcome you to the Ailaishi Creator Family! 💗
 Looking forward to connecting with you!
@@ -190,9 +185,6 @@ Ailaishi Team`,
 
 期待你的回复！你也可以直接通过 WhatsApp 联系我，了解更多合作详情。
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Best wishes,
 Huahua
 Ailaishi Beauty Team
@@ -221,9 +213,6 @@ Outstanding creators may enjoy ongoing collaborations, early access to new produ
 💌 Interested in Collaborating?
 
 We'd love to hear from you! Simply reply to this message or contact me directly via WhatsApp.
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Best wishes,
 Huahua
@@ -254,9 +243,6 @@ Premium Lash Glue 💕`,
 
 期待你的回复，也欢迎通过 WhatsApp 直接联系我！
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team 💕`,
     en: `Hi beautiful! 😍
@@ -278,9 +264,6 @@ We hope this can be more than just a one-time promotion. We'd love to grow toget
 💌 Would you be interested in learning more?
 
 We can't wait to hear from you! Feel free to contact me directly via WhatsApp.
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team 💕`,
@@ -307,9 +290,6 @@ Ailaishi Beauty Team 💕`,
 
 💌 感兴趣吗？欢迎联系我了解合作详情！
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Best wishes,
 Huahua
 Ailaishi Beauty Team 💕`,
@@ -330,9 +310,6 @@ Here's what we offer:
 Our goal is to help you create amazing content while giving you opportunities to earn more!
 
 💌 Interested? Contact me to learn more!
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Best wishes,
 Huahua
@@ -724,9 +701,6 @@ Outstanding creators may receive early access to new products, more promotional 
 We're genuinely excited about the possibility of working together and helping you create amazing content while unlocking more earning opportunities!
 
 💌 If you're interested, simply reply to this message or contact me directly via WhatsApp to discuss the collaboration details!
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Best wishes,
 Huahua

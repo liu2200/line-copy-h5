@@ -37,9 +37,6 @@ window.SCRIPT_LIBRARY_DATA.interest = [
 
 期待与你开启合作！💗
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team`,
     en: `Hi lovely! 💕 We're so happy to hear that you're interested in collaborating with us!
@@ -82,9 +79,6 @@ Ailaishi Beauty Team`,
 
 如果你接受这样的合作方式，我们就可以开始确认寄送信息啦！💕
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team`,
     en: `Hi beautiful! 😍
@@ -100,9 +94,6 @@ Once you receive the products, we'd like you to create the video by following ou
 We'll support you throughout the process. Your main task will be to film and publish the video according to the script!
 
 If this collaboration arrangement works for you, we can start confirming your shipping details! 💕
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team`,
@@ -130,9 +121,6 @@ Ailaishi Beauty Team`,
 
 期待你的确认！💗
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team`,
     en: `Hi lovely! 💕 Thank you for being interested in joining the Ailaishi Creator Program!
@@ -153,9 +141,6 @@ This helps ensure that the content follows the direction of our promotional camp
 If you're comfortable following our script, we can move forward with the collaboration and arrange your samples!
 
 Looking forward to your confirmation! 💗
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team`,
@@ -180,9 +165,6 @@ Ailaishi Beauty Team`,
 
 期待你的回复！🥰
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team`,
     en: `Hi lovely! 💗
@@ -200,9 +182,6 @@ We'll make the filming process as simple and clear as possible and provide creat
 If you're happy to create the video according to our script, we can move forward with arranging your samples.
 
 Looking forward to your reply! 🥰
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team`,
@@ -229,9 +208,6 @@ Ailaishi Beauty Team`,
 
 期待与你合作！💗
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team`,
     en: `Hi lovely! 💕 We're really looking forward to working with you!
@@ -251,9 +227,6 @@ Please note that the promotional video needs to follow our provided script and k
 If this collaboration process works for you, we can start arranging your samples right away!
 
 Looking forward to working with you! 💗
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team`,
@@ -276,9 +249,6 @@ Ailaishi Beauty Team`,
 
 期待你的确认！💕
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team`,
     en: `Hi lovely! 😍
@@ -294,9 +264,6 @@ Would you be comfortable following our script when creating the video?
 If so, we can move forward with confirming your shipping details and arranging the delivery!
 
 Looking forward to your confirmation! 💕
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team`,
@@ -322,9 +289,6 @@ Ailaishi Beauty Team`,
 
 期待你的加入！💗
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team`,
     en: `Hi beautiful! 💕
@@ -343,9 +307,6 @@ We hope your product demonstration will help more customers discover this produc
 If you're happy to follow our script, we can start arranging your samples!
 
 We'd love to have you on board! 💗
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team`,
@@ -372,9 +333,6 @@ Ailaishi Beauty Team`,
 
 期待你的回复！💗
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team`,
     en: `Hi lovely! 💕 That's wonderful! We're so happy to move forward with this collaboration!
@@ -394,9 +352,6 @@ Once you receive the products, please create your TikTok video according to our 
 If you're happy with these collaboration arrangements, just let me know, and we'll move forward with the sample shipment!
 
 Looking forward to hearing from you! 💗
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team`,
@@ -421,9 +376,6 @@ Ailaishi Beauty Team`,
 
 期待与你合作！💕
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Huahua
 Ailaishi Beauty Team`,
     en: `Hi lovely! 💗
@@ -441,9 +393,6 @@ We'll also provide filming references to help you complete the video smoothly.
 If you're happy with our content requirements, we can proceed with the sample shipment and confirm the remaining collaboration details!
 
 Looking forward to working with you! 💕
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Huahua
 Ailaishi Beauty Team`,
@@ -472,9 +421,6 @@ Ailaishi Beauty Team`,
 
 期待与你一起开启这次合作！💗
 
-📲 WhatsApp：+91 2248 0044
-👉 直接联系 Huahua：https://wa.me/9122480044
-
 Best wishes,
 Huahua
 Ailaishi Beauty Team
@@ -498,9 +444,6 @@ We'd love to confirm the final collaboration arrangements:
 If you're happy with these arrangements, please reply to confirm, and we'll start organizing your sample shipment!
 
 We're excited to get started with you! 💗
-
-📲 WhatsApp: +91 2248 0044
-👉 Chat with Huahua directly: https://wa.me/9122480044
 
 Best wishes,
 Huahua
